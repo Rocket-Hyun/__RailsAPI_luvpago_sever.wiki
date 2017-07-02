@@ -32,7 +32,7 @@
 >     [Body]
 >     {
 >       "name": "정순"
->       "fcmToken": "f3iDP3aghcc:APA91bE_n3b2IepFR5ZKk1thfaketokenafbhVCWENFJZJ12nDUZgnL6mmV5EBDvEqTNp5b"
+>       "fcmToken": "f3iDP3aghcc:APA91bE_n3b2IepFR5ZKk1thfaketokenafbhVCWENFJZJ12nfaketoken5EBDvEqTNp5b"
 >     }
 > * 전송 성공시 success 메세지 반환
 
