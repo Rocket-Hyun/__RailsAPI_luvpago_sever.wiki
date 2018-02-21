@@ -1,5 +1,4 @@
 
-
 # RESTFUL API
 ### 유저 회원가입 (email 방식만)
     [POST] /users
@@ -32,7 +31,7 @@
 >     [Body]
 >     {
 >       "name": "정순"
->       "fcmToken": "f3iDP3aghcc:APA91bE_n3b2IepFR5ZKk1thfaketokenafbhVCWENFJZJ12nfaketoken5EBDvEqTNp5b"
+>       "fcmToken": "f3iDP3aghcc:APA91bE_n3b2IepFR5ZKk1thfaketokenafbhVCWENFJZJ12nDUZgnL6mmV5EBDvEqTNp5b"
 >     }
 > * 전송 성공시 success 메세지 반환
 
@@ -56,6 +55,48 @@
 > * 페이스북 로그인은 password에 토큰값
 > * 페이스북 로그인은 첫 로그인시엔 회원가입, 이후엔 로그인
 > * 로그인 성공시 JWT 토큰값 반환
+
+
+### 설문지 Create
+    [POST] /surveys
+>     {
+>       "models": [],
+>       "name": "첫번째 설문지",
+>       "questions": "[]",
+>       "answerCodes": "02001001",
+>       "version": "1.0.0",
+>       "surveyId": "23",
+>       "desc": "설명"
+>     }
+> * 성공시 survey 값 반환
+
+
+### 설문지 Read
+    [GET] /surveys
+> * 성공시 모든 surveys값 반환
+
+    [GET] /surveys/:surveyId
+> * 성공시 해당 survey값 반환
+
+
+### 설문지 Update
+    [PATCH] /surveys/:surveyId
+>     {
+>       "models": [],
+>       "name": "첫번째 설문지",
+>       "questions": "[]",
+>       "answerCodes": "02001001",
+>       "version": "1.0.0",
+>       "surveyId": "23",
+>       "desc": "설명"
+>     }
+> * 성공시 해당 survey값 반환
+
+
+### 설문지 Delete
+    [DELETE] /surveys/:surveyId
+> * 성공시 해당 survey값 삭제 성공 msg 반환
+
 
 ### 썸 Request 보내는곳
 #### 썸 CREATE
